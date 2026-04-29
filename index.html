@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memória Progressiva</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Tela Inicial -->
+    <section id="start-screen" class="screen glass-panel">
+        <h1>Jogo da Memória</h1>
+        <p>Encontre todos os pares de cartas no menor tempo possível.</p>
+        <ul class="rules">
+            <li>Nível 1: 3 Pares em 15s</li>
+            <li>Nível 2: 4 Pares em 12s</li>
+            <li>Nível 3: 6 Pares em 20s</li>
+        </ul>
+        <button id="start-btn" class="primary-btn">Começar Aventura</button>
+    </section>
+
+    <!-- Tela do Jogo -->
+    <section id="game-screen" class="screen hidden">
+        <header class="game-header glass-panel">
+            <div class="level-info">Nível <span id="level-display">1</span></div>
+            <div class="timer">Tempo: <span id="time-display">30</span>s</div>
+        </header>
+        
+        <main class="game-board-container">
+            <div id="game-board" class="board">
+                <!-- Cartas serão geradas aqui -->
+            </div>
+        </main>
+    </section>
+
+    <!-- Tela de Nível Concluído (Transição) -->
+    <section id="level-complete-screen" class="screen hidden glass-panel">
+        <h2>Nível Concluído!</h2>
+        <p>Prepare-se, o próximo nível será mais rápido!</p>
+        <button id="next-level-btn" class="primary-btn">Próximo Nível</button>
+    </section>
+
+    <!-- Tela de Vitória -->
+    <section id="win-screen" class="screen hidden glass-panel success">
+        <h2>🏆 Vitória! 🏆</h2>
+        <p>Você completou todos os níveis com sucesso!</p>
+        <button id="restart-win-btn" class="primary-btn">Jogar Novamente</button>
+    </section>
+
+    <!-- Tela de Derrota -->
+    <section id="lose-screen" class="screen hidden glass-panel danger">
+        <h2>Fim de Jogo</h2>
+        <p>O tempo acabou!</p>
+        <button id="restart-lose-btn" class="primary-btn">Tentar Novamente</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
